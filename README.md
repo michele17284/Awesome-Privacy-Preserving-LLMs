@@ -52,6 +52,7 @@ LLMs have taken the world by storm, showing outstanding capabilities in several 
 - [Quantifying Privacy Risks of Masked Language Models Using Membership Inference Attacks](https://aclanthology.org/2022.emnlp-main.570/) Demonstrate the effectiveness of MIA designed against LMs trained with Masked Language Modeling objectives.
 - [Membership Inference Attacks against Language Models via Neighbourhood Comparison](https://arxiv.org/abs/2305.18462) Use a sentence and its perturbed version and propose that the model should act similarly with both if the sentence is not in the training set.
 - [On the privacy risk of in-context learning](https://virtual2023.aclweb.org/paper_TrustNLP_13.html) Show that LLMs, are vulnerable to MIAs that target datasets used during prompt training.
+- [ReCaLL: Membership Inference via Relative Conditional Log-Likelihoods](https://aclanthology.org/2024.emnlp-main.493/) Detect LLM pretraining data by measuring the relative drop in conditional log-likelihood when prefixing non-member context (EMNLP 2024).
 
 ## Model Inversion
 
